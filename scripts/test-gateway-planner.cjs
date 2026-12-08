@@ -1,0 +1,21 @@
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const os = require('node:os');
+const path = require('node:path');
+const {spawnSync} = require('node:child_process');
+
+const dist = path.resolve(__dirname, '..', 'dist');
+const gateway = fs.mkdtempSync(path.join(os.tmpdir(), 'nort-planner-guard-'));
+const staged = path.join(gateway, 'workout-planner');
+fs.cpSync(dist, staged, {recursive:true});
+const run = () => spawnSync(process.execPath, [path.join(__dirname, 'check-gateway-planner.cjs'), gateway], {encoding:'utf8'});
+assert.equal(run().status, 0, 'matching build should pass');
+const index = path.join(staged, 'index.html');
+const original = fs.readFileSync(index);
+fs.appendFileSync(index, '<!-- stale -->');
+assert.notEqual(run().status, 0, 'stale index should fail');
+fs.writeFileSync(index, original);
+const art = path.join(staged, 'exercises-premium', fs.readdirSync(path.join(dist, 'exercises-premium')).find(file => file.endsWith('.png')));
+fs.unlinkSync(art);
+assert.notEqual(run().status, 0, 'missing illustration should fail');
+console.log('PASS planner deployment guard rejects stale HTML and missing artwork');

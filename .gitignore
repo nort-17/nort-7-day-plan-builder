@@ -4,3 +4,14 @@ dist
 *.local
 verification-*.png
 tsconfig.tsbuildinfo
+
+# full built copies of past deploys, kept on disk only
+releases/
+__pycache__/
+.playwright-cli/
+
+# internal working files, kept on disk only (not for the public repo)
+planning/
+audits/
+test-results/
+pre-mortem-*.md

@@ -1,24 +1,26 @@
 export type FitnessLevel = "beginner" | "returning" | "active" | "advanced";
-export type MainGoal = "fat_loss" | "fitness" | "strength" | "consistency" | "confidence";
-export type Equipment = "none" | "bands" | "dumbbells" | "kettlebell" | "full";
-export type WorkoutStyle = "low_impact" | "strength" | "circuits" | "mixed";
-export type Limitation = "no_jumping" | "knee" | "back" | "shoulder" | "none";
-export type Obstacle = "busy" | "motivation" | "confusion" | "soreness" | "all_or_nothing";
-export type Confidence = "low" | "medium" | "high";
+export type MainGoal = "recomp" | "fat_loss" | "muscle" | "consistency";
+export type TrainingLocation = "gym" | "home" | "calisthenics_park" | "hotel";
+export type Equipment = "bodyweight" | "bands" | "free_weights" | "full_gym" | "kettlebell" | "park_bars";
+export type WorkoutStyle = "hypertrophy" | "strength" | "low_impact" | "circuits";
+export type Limitation = "knee" | "back" | "shoulder" | "none";
+export type Obstacle = "busy" | "motivation" | "confusion" | "all_or_nothing";
 
 export type QuizAnswers = {
   fitnessLevel: FitnessLevel;
+  trainingLocation: TrainingLocation;
   mainGoal: MainGoal;
-  sessionTime: 10 | 20 | 30 | 45;
+  sessionTime: 20 | 30 | 45 | 60;
+  trainingDays: 1 | 2 | 3 | 4;
   equipment: Equipment;
   workoutStyle: WorkoutStyle;
   limitations: Limitation[];
   obstacle: Obstacle;
-  confidence: Confidence;
 };
 
 export type LeadData = {
   firstName: string;
+  lastName: string;
   email: string;
 };
 
@@ -49,6 +51,9 @@ export type WorkoutDay = {
   exercises: Exercise[];
   finisher?: Exercise[];
   checklist: string[];
+  limitedCoverage?: boolean;
+  coverageNote?: string;
+  lightPractice?: boolean;
 };
 
 export type ExerciseSwap = {

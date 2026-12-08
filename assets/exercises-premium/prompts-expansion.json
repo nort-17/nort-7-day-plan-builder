@@ -1,0 +1,156 @@
+{
+  "mode": "built-in image_gen",
+  "reference": "masters/glute-bridge.png",
+  "assets": [
+    {
+      "name": "Push-up",
+      "id": "push-up",
+      "prompt": "Use case scientific-educational. One premium polished 3D exercise illustration. Reference image is exact UNISEX character/style only: fully clothed gender-neutral faceless silver porcelain mannequin, ordinary balanced athletic proportions no pronounced muscles, charcoal short-sleeved T-SHIRT and joggers, charcoal sneakers lime trim. New pose: Side view full push-up lowered position on mat, hands under slightly wider than shoulders, toes planted, body straight from head to heels, elbows bent about45degrees to torso. Accurate anatomy exactly2arms2legs natural hands. Entire person and equipment visible breathing room. Beautiful detailed fabric softstudio shading, landscape3:2. Transparent background, no room, glowbackdrop, text,arrows,logos,ghostlimbs.",
+      "path": "C:\\Users\\nort1\\.codex\\generated_images\\01a0f057-9a25-7b83-864b-adc777ee5d93\\exec-4e8e402a-14ba-4eec-a91c-abf0c0ae10f7.png"
+    },
+    {
+      "name": "Knee push-up",
+      "id": "knee-push-up",
+      "prompt": "Use case scientific-educational. One premium polished 3D exercise illustration. Reference image is exact UNISEX character/style only: fully clothed gender-neutral faceless silver porcelain mannequin, ordinary balanced athletic proportions no pronounced muscles, charcoal short-sleeved T-SHIRT and joggers, charcoal sneakers lime trim. New pose: Side view knee push-up lowered position, knees on mat, body straight head to knees, feet relaxed raised slightly, hands grounded elbows bent. Accurate anatomy exactly2arms2legs natural hands. Entire person and equipment visible breathing room. Beautiful detailed fabric softstudio shading, landscape3:2. Transparent background, no room, glowbackdrop, text,arrows,logos,ghostlimbs.",
+      "path": "C:\\Users\\nort1\\.codex\\generated_images\\01a0f057-9a25-7b83-864b-adc777ee5d93\\exec-fff94817-2341-4880-9a04-81c2494d655b.png"
+    },
+    {
+      "name": "Bench incline push-up",
+      "id": "bench-incline-push-up",
+      "prompt": "Use case scientific-educational. One premium polished 3D exercise illustration. Reference image is exact UNISEX character/style only: fully clothed gender-neutral faceless silver porcelain mannequin, ordinary balanced athletic proportions no pronounced muscles, charcoal short-sleeved T-SHIRT and joggers, charcoal sneakers lime trim. New pose: Side view incline push-up hands on sturdy fixed low charcoal park bench, feet grounded behind, straight inclined body, elbows bent. Entire bench and body. Accurate anatomy exactly2arms2legs natural hands. Entire person and equipment visible breathing room. Beautiful detailed fabric softstudio shading, landscape3:2. Transparent background, no room, glowbackdrop, text,arrows,logos,ghostlimbs.",
+      "path": "C:\\Users\\nort1\\.codex\\generated_images\\01a0f057-9a25-7b83-864b-adc777ee5d93\\exec-c681bbeb-340e-4cf6-8937-febbbc50d83c.png"
+    },
+    {
+      "name": "Inverted row",
+      "id": "inverted-row",
+      "prompt": "Use case scientific-educational. One premium polished 3D exercise illustration. Reference image is exact UNISEX character/style only: fully clothed gender-neutral faceless silver porcelain mannequin, ordinary balanced athletic proportions no pronounced muscles, charcoal short-sleeved T-SHIRT and joggers, charcoal sneakers lime trim. New pose: Side view inverted bodyweight row UNDER secure horizontal LOW fixed park bar. Both hands gripping bar, straight body slanted under bar, heels grounded, chest pulled toward bar elbows bent. Sturdy supports visible nofloatingbar. Accurate anatomy exactly2arms2legs natural hands. Entire person and equipment visible breathing room. Beautiful detailed fabric softstudio shading, landscape3:2. Transparent background, no room, glowbackdrop, text,arrows,logos,ghostlimbs.",
+      "path": "C:\\Users\\nort1\\.codex\\generated_images\\01a0f057-9a25-7b83-864b-adc777ee5d93\\exec-d0c0d3a4-4953-4b73-b019-7986c918838d.png"
+    },
+    {
+      "name": "Pull-up",
+      "id": "pull-up",
+      "prompt": "Use case scientific-educational. One premium polished 3D exercise illustration. Reference image is exact UNISEX character/style only: fully clothed gender-neutral faceless silver porcelain mannequin, ordinary balanced athletic proportions no pronounced muscles, charcoal short-sleeved T-SHIRT and joggers, charcoal sneakers lime trim. New pose: Three-quarter front side view pull-up at top on secure HIGH fixed horizontal park bar above head, both hands overhand grip shoulderwidth, elbows bent down, chin just above bar, feet offground knees slightly bent. Entire bar supports and person visible. Accurate anatomy exactly2arms2legs natural hands. Entire person and equipment visible breathing room. Beautiful detailed fabric softstudio shading, landscape3:2. Transparent background, no room, glowbackdrop, text,arrows,logos,ghostlimbs.",
+      "path": "C:\\Users\\nort1\\.codex\\generated_images\\01a0f057-9a25-7b83-864b-adc777ee5d93\\exec-f6cc9f88-ef82-490e-9448-40b8266ac63a.png"
+    },
+    {
+      "name": "Bench step-up",
+      "id": "bench-step-up",
+      "prompt": "Use case scientific-educational. One premium polished 3D exercise illustration. Reference exact UNISEX character/style only: fullyclothed gender-neutral faceless silverporcelain mannequin balanced everyday proportions no muscles, charcoal short-sleeved T-SHIRT and joggers, sneakers limetrim. New pose: Side view step-up on LOW sturdy fixed bench below knee height, leading foot fully on bench knee bent, rear foot leaving ground as person steps up, torso upright arms relaxed. Accurate2arms2legs naturalhands. Entire body/equipment breathingroom. Beautiful fabric softstudio shading, landscape3:2. Transparent background no room,glowbackdrop,text,arrows,logos,ghosts.",
+      "path": "C:\\Users\\nort1\\.codex\\generated_images\\01a0f057-9a25-7b83-864b-adc777ee5d93\\exec-a5598b79-bfd2-46ae-8c1b-8aa92fdfd270.png"
+    },
+    {
+      "name": "Reverse lunge",
+      "id": "reverse-lunge",
+      "prompt": "Use case scientific-educational. One premium polished 3D exercise illustration. Reference exact UNISEX character/style only: fullyclothed gender-neutral faceless silverporcelain mannequin balanced everyday proportions no muscles, charcoal short-sleeved T-SHIRT and joggers, sneakers limetrim. New pose: Side three-quarter view reverse lunge lowered position, one foot forward flat, other foot stepped backward toe grounded heel raised, both knees bent, torso upright. Noequipment. Accurate2arms2legs naturalhands. Entire body/equipment breathingroom. Beautiful fabric softstudio shading, landscape3:2. Transparent background no room,glowbackdrop,text,arrows,logos,ghosts.",
+      "path": "C:\\Users\\nort1\\.codex\\generated_images\\01a0f057-9a25-7b83-864b-adc777ee5d93\\exec-3f9a933b-dd95-4ba5-a912-544c36a38cca.png"
+    },
+    {
+      "name": "Single-leg glute bridge",
+      "id": "single-leg-glute-bridge",
+      "prompt": "Use case scientific-educational. One premium polished 3D exercise illustration. Reference exact UNISEX character/style only: fullyclothed gender-neutral faceless silverporcelain mannequin balanced everyday proportions no muscles, charcoal short-sleeved T-SHIRT and joggers, sneakers limetrim. New pose: Side view on mat headleft feetright, shoulders and arms on floor, hips lifted, ONE foot planted knee bent, OTHER leg extended upward diagonally from hip, hips level. Exactly2legs. Accurate2arms2legs naturalhands. Entire body/equipment breathingroom. Beautiful fabric softstudio shading, landscape3:2. Transparent background no room,glowbackdrop,text,arrows,logos,ghosts.",
+      "path": "C:\\Users\\nort1\\.codex\\generated_images\\01a0f057-9a25-7b83-864b-adc777ee5d93\\exec-6553b6a3-e820-408c-a4e1-5fa3709c3664.png"
+    },
+    {
+      "name": "Bird dog",
+      "id": "bird-dog",
+      "prompt": "Use case scientific-educational. One premium polished 3D exercise illustration. Reference exact UNISEX character/style only: fullyclothed gender-neutral faceless silverporcelain mannequin balanced everyday proportions no muscles, charcoal short-sleeved T-SHIRT and joggers, sneakers limetrim. New pose: Side three-quarter view on mat hands and knees, LEFT arm reaching straight forward at shoulder height and RIGHT leg extended straight backward at hipheight. Other hand and knee support body, neutral levelback. Exactly2arms2legs. Accurate2arms2legs naturalhands. Entire body/equipment breathingroom. Beautiful fabric softstudio shading, landscape3:2. Transparent background no room,glowbackdrop,text,arrows,logos,ghosts.",
+      "path": "C:\\Users\\nort1\\.codex\\generated_images\\01a0f057-9a25-7b83-864b-adc777ee5d93\\exec-e8eb8a18-36e4-47b0-83d5-d9554bb285f9.png"
+    },
+    {
+      "name": "Forearm plank",
+      "id": "forearm-plank",
+      "prompt": "Use case scientific-educational. One premium polished 3D exercise illustration. Reference exact UNISEX character/style only: fullyclothed gender-neutral faceless silverporcelain mannequin balanced everyday proportions no muscles, charcoal short-sleeved T-SHIRT and joggers, sneakers limetrim. New pose: Side view forearm plank on mat, elbows directly under shoulders forearms grounded hands apart, toesgrounded, straight body head hips heels, neutralneck. Accurate2arms2legs naturalhands. Entire body/equipment breathingroom. Beautiful fabric softstudio shading, landscape3:2. Transparent background no room,glowbackdrop,text,arrows,logos,ghosts.",
+      "path": "C:\\Users\\nort1\\.codex\\generated_images\\01a0f057-9a25-7b83-864b-adc777ee5d93\\exec-4762a006-835a-42f9-a6e3-50664e770a81.png"
+    },
+    {
+      "name": "Side plank",
+      "id": "side-plank",
+      "prompt": "Scientific-educational premium polished3D exerciseillustration. Reference exact UNISEX style/character only: fullyclothed faceless silverporcelain genderneutral mannequin everydayproportions, charcoal T-SHIRT joggers sneakers subtlelime trim. NEW POSE: Three-quarter frontside view SIDE forearm plank on mat. Supporting elbow directlyunder shoulder forearmgrounded, legs straight feet stacked, hips lifted body straight shoulder hip ankles, free hand on hip. Correct anatomy2arms2legs naturalhands. Entire body/equipment with breathingroom, detailedfabric softstudioshading. Landscape3:2 transparentbackground no room,glowbackdrop,text,arrows,logos,ghosts.",
+      "path": "C:\\Users\\nort1\\.codex\\generated_images\\01a0f057-9a25-7b83-864b-adc777ee5d93\\exec-35a0ae9b-761a-4fc8-9474-7d93b54f281a.png"
+    },
+    {
+      "name": "Dumbbell bench press",
+      "id": "dumbbell-bench-press",
+      "prompt": "Scientific-educational premium polished3D exerciseillustration. Reference exact UNISEX style/character only: fullyclothed faceless silverporcelain genderneutral mannequin everydayproportions, charcoal T-SHIRT joggers sneakers subtlelime trim. NEW POSE: Side three-quarter view lying faceup on flat charcoal weightBENCH, feet grounded, ONEdumbbell EACHhand abovechest arms nearlyextended. Entire benchbody weights. Correct anatomy2arms2legs naturalhands. Entire body/equipment with breathingroom, detailedfabric softstudioshading. Landscape3:2 transparentbackground no room,glowbackdrop,text,arrows,logos,ghosts.",
+      "path": "C:\\Users\\nort1\\.codex\\generated_images\\01a0f057-9a25-7b83-864b-adc777ee5d93\\exec-af3a4009-7f32-4e12-9bd0-94302e17bec6.png"
+    },
+    {
+      "name": "Dumbbell shoulder press",
+      "id": "dumbbell-shoulder-press",
+      "prompt": "Scientific-educational premium polished3D exerciseillustration. Reference exact UNISEX style/character only: fullyclothed faceless silverporcelain genderneutral mannequin everydayproportions, charcoal T-SHIRT joggers sneakers subtlelime trim. NEW POSE: Standing upright three-quarterfront view dumbbell overheadshoulderpress, oneDB eachhand abovehead arms nearlystraight elbows slightbend, wristsneutral backnotarched. No bench. Correct anatomy2arms2legs naturalhands. Entire body/equipment with breathingroom, detailedfabric softstudioshading. Landscape3:2 transparentbackground no room,glowbackdrop,text,arrows,logos,ghosts.",
+      "path": "C:\\Users\\nort1\\.codex\\generated_images\\01a0f057-9a25-7b83-864b-adc777ee5d93\\exec-3957197d-f381-408c-96e7-c8f8f26b47b9.png"
+    },
+    {
+      "name": "Lat pulldown",
+      "id": "lat-pulldown",
+      "prompt": "Scientific-educational premium polished3D exerciseillustration. Reference exact UNISEX style/character only: fullyclothed faceless silverporcelain genderneutral mannequin everydayproportions, charcoal T-SHIRT joggers sneakers subtlelime trim. NEW POSE: Three-quarterside view seatedon latpulldownmachine thighsunderpad feetgrounded, bothhandswideoverhandgrip LONG overheadbar pulled in FRONT toward upperchest, elbows down, overheadcablepulleyvisible, neutralback slightlean. Correct anatomy2arms2legs naturalhands. Entire body/equipment with breathingroom, detailedfabric softstudioshading. Landscape3:2 transparentbackground no room,glowbackdrop,text,arrows,logos,ghosts.",
+      "path": "C:\\Users\\nort1\\.codex\\generated_images\\01a0f057-9a25-7b83-864b-adc777ee5d93\\exec-90c59fc1-4dd7-4b50-b00f-121441944abb.png"
+    },
+    {
+      "name": "Seated leg curl",
+      "id": "seated-leg-curl",
+      "prompt": "Scientific-educational premium 3D illustration. Match supplied UNISEX character: fully clothed neutral silver porcelain faceless mannequin charcoal T-shirt/joggers/sneakers lime trim. Exercise: SEATED HAMSTRING CURL FINISH POSITION, strict true SIDE PROFILE facing right. Back supported, thighs horizontal pointing right, thigh pad above knees. Both knees flexed deeply past90degrees, lower legs slope BACKWARD DOWN TO LEFT underneath seat, heels almost underneath buttocks, toes point right. Resistance cylindrical roller is at BACK OF ANKLES on LEFT SIDE of shins, not in front. Absolutely NOT leg extension. Show correct compact seated hamstring curl machine with backrest, seat, thighpad and behind-ankle roller. Full body/machine visible, soft studio shading. Transparent background, no text arrows or logos, landscape3:2.",
+      "path": "C:\\Users\\nort1\\.codex\\generated_images\\01a0f057-9a25-7b83-864b-adc777ee5d93\\exec-dd542bb3-8241-4b65-b76c-9f74d5bc5c64.png"
+    },
+    {
+      "name": "Cable triceps pushdown",
+      "id": "cable-triceps-pushdown",
+      "prompt": "Scientific educational premiumpolished3D exerciseillustration. Reference exactUNISEXcharacter/styleonly: fullyclothed facelesssilverporcelain genderneutral mannequin balanced everydayproportions, charcoalT-SHIRT joggers sneakers limetrim. NEWPOSE: Side3quarter standing facing highcablepulley, elbows tucked at sides, hands gripping shortstraightbar pushed down toward thighs, arms almoststraight upperarmsstill, cable from hands UP to pulley. Whole compact machine/body. Accurate2arms2legs naturalhands, fullbody and equipmentwithbreathingroom, detailedfabric softstudio shading. Landscape3:2 transparentbackground no room,glowbackdrop,text,arrows,logos,ghosts.",
+      "path": "C:\\Users\\nort1\\.codex\\generated_images\\01a0f057-9a25-7b83-864b-adc777ee5d93\\exec-d9af8379-5740-4be6-a78a-bc4eb6dec4eb.png"
+    },
+    {
+      "name": "Dumbbell biceps curl",
+      "id": "dumbbell-biceps-curl",
+      "prompt": "Scientific educational premiumpolished3D exerciseillustration. Reference exactUNISEXcharacter/styleonly: fullyclothed facelesssilverporcelain genderneutral mannequin balanced everydayproportions, charcoalT-SHIRT joggers sneakers limetrim. NEWPOSE: Standing side3quarter, TWO dumbbells oneineachhand palmsup, elbows tucked near torso bent90degrees weights curled infront of waist. Neutralback no swing. Accurate2arms2legs naturalhands, fullbody and equipmentwithbreathingroom, detailedfabric softstudio shading. Landscape3:2 transparentbackground no room,glowbackdrop,text,arrows,logos,ghosts.",
+      "path": "C:\\Users\\nort1\\.codex\\generated_images\\01a0f057-9a25-7b83-864b-adc777ee5d93\\exec-f04e78d4-b63c-4b2d-95e9-3623dcb56424.png"
+    },
+    {
+      "name": "Band squat",
+      "id": "band-squat",
+      "prompt": "Scientific educational premiumpolished3D exerciseillustration. Reference exactUNISEXcharacter/styleonly: fullyclothed facelesssilverporcelain genderneutral mannequin balanced everydayproportions, charcoalT-SHIRT joggers sneakers limetrim. NEWPOSE: Side3quarter squat lowered hipsback heelsflat, lime longband securely UNDER BOTH FEET, oneend heldineachhand at shoulderheight so bandruns fromfoottohands outsidebody. No anchors. Accurate2arms2legs naturalhands, fullbody and equipmentwithbreathingroom, detailedfabric softstudio shading. Landscape3:2 transparentbackground no room,glowbackdrop,text,arrows,logos,ghosts.",
+      "path": "C:\\Users\\nort1\\.codex\\generated_images\\01a0f057-9a25-7b83-864b-adc777ee5d93\\exec-2c24ead0-4e43-49f2-b3f2-1739e2ec2004.png"
+    },
+    {
+      "name": "Band bent-over row",
+      "id": "band-bent-over-row",
+      "prompt": "Scientific educational premiumpolished3D exerciseillustration. Reference exactUNISEXcharacter/styleonly: fullyclothed facelesssilverporcelain genderneutral mannequin balanced everydayproportions, charcoalT-SHIRT joggers sneakers limetrim. NEWPOSE: Side3quarter neutralback hiphinge knees softlybent, limeband securely UNDER BOTHFEET, endsineachhand pulling toward lowerribs elbowsback. No externalanchor. Accurate2arms2legs naturalhands, fullbody and equipmentwithbreathingroom, detailedfabric softstudio shading. Landscape3:2 transparentbackground no room,glowbackdrop,text,arrows,logos,ghosts.",
+      "path": "C:\\Users\\nort1\\.codex\\generated_images\\01a0f057-9a25-7b83-864b-adc777ee5d93\\exec-a0408614-1fcd-4120-9d57-9f05a9c6fe85.png"
+    },
+    {
+      "name": "Band pull-apart",
+      "id": "band-pull-apart",
+      "prompt": "Scientific educational premiumpolished3D exerciseillustration. Reference exactUNISEXcharacter/styleonly: fullyclothed facelesssilverporcelain genderneutral mannequin balanced everydayproportions, charcoalT-SHIRT joggers sneakers limetrim. NEWPOSE: Standingfront3quarter, botharms at shoulderheight infront and spreadwide in T, holding limeband taut horizontally BETWEEN HANDS at chestheight. Elbows slightlybent shouldersdown, noanchor. Accurate2arms2legs naturalhands, fullbody and equipmentwithbreathingroom, detailedfabric softstudio shading. Landscape3:2 transparentbackground no room,glowbackdrop,text,arrows,logos,ghosts.",
+      "path": "C:\\Users\\nort1\\.codex\\generated_images\\01a0f057-9a25-7b83-864b-adc777ee5d93\\exec-38002cf9-c03a-43bd-8da2-65654b00f9f1.png"
+    },
+    {
+      "name": "Kettlebell deadlift",
+      "id": "kettlebell-deadlift",
+      "prompt": "Use case: scientific-educational. Create one premium polished 3D exercise illustration. Reference image is exact UNISEX character and style only: fully clothed gender-neutral faceless silver porcelain mannequin, ordinary balanced proportions, charcoal short-sleeved T-SHIRT, jogger trousers and sneakers with subtle lime trim. NEW POSE: Side three-quarter view kettlebell deadlift bottom position. Feet slightly wider than hips, hips hinged backward knees softly bent, neutral straight back. BOTH hands hold ONE charcoal kettlebell handle between legs close to floor. Accurate natural hands and two arms/two legs. Entire body/equipment visible with breathing room, detailed fabric and soft studio shading. Landscape 3:2, transparent background. No room, glow backdrop, text, arrows, logos, or ghost limbs.",
+      "path": "C:\\Users\\nort1\\.codex\\generated_images\\01a0f057-9a25-7b83-864b-adc777ee5d93\\exec-5dafe9e1-67a2-4991-92e5-2be9183304cd.png"
+    },
+    {
+      "name": "Kettlebell goblet squat",
+      "id": "kettlebell-goblet-squat",
+      "prompt": "Use case: scientific-educational. Create one premium polished 3D exercise illustration. Reference image is exact UNISEX character and style only: fully clothed gender-neutral faceless silver porcelain mannequin, ordinary balanced proportions, charcoal short-sleeved T-SHIRT, jogger trousers and sneakers with subtle lime trim. NEW POSE: Side three-quarter view goblet squat lowered, heels grounded hips low knees bent. BOTH hands hold ONE charcoal kettlebell by horns close against chest elbows beneath bell. Accurate natural hands and two arms/two legs. Entire body/equipment visible with breathing room, detailed fabric and soft studio shading. Landscape 3:2, transparent background. No room, glow backdrop, text, arrows, logos, or ghost limbs.",
+      "path": "C:\\Users\\nort1\\.codex\\generated_images\\01a0f057-9a25-7b83-864b-adc777ee5d93\\exec-1c5b70a0-cd1b-4483-ac39-0456684c01d5.png"
+    },
+    {
+      "name": "Kettlebell floor press",
+      "id": "kettlebell-floor-press",
+      "prompt": "Use case: scientific-educational. Create one premium polished 3D exercise illustration. Reference image is exact UNISEX character and style only: fully clothed gender-neutral faceless silver porcelain mannequin, ordinary balanced proportions, charcoal short-sleeved T-SHIRT, jogger trousers and sneakers with subtle lime trim. NEW POSE: Supine on thin mat head left feet right, knees bent feet flat. SINGLE ARM kettlebell floor press: near right hand grips ONE charcoal kettlebell handle above chest, arm extended upward bell resting outside back of forearm. Other arm rests on mat. No bench. Accurate natural hands and two arms/two legs. Entire body/equipment visible with breathing room, detailed fabric and soft studio shading. Landscape 3:2, transparent background. No room, glow backdrop, text, arrows, logos, or ghost limbs.",
+      "path": "C:\\Users\\nort1\\.codex\\generated_images\\01a0f057-9a25-7b83-864b-adc777ee5d93\\exec-d6a79a90-db65-408d-bca9-e2c5c235bfd6.png"
+    },
+    {
+      "name": "One-arm kettlebell row",
+      "id": "one-arm-kettlebell-row",
+      "prompt": "Use case: scientific-educational. Create one premium polished 3D exercise illustration. Reference image is exact UNISEX character and style only: fully clothed gender-neutral faceless silver porcelain mannequin, ordinary balanced proportions, charcoal short-sleeved T-SHIRT, jogger trousers and sneakers with subtle lime trim. NEW POSE: Side three-quarter view hinged neutral back, staggered feet both grounded, LEFT hand braced on OWN front thigh above knee. RIGHT hand draws ONE charcoal kettlebell toward right hip elbow back. NO BENCH or furniture. Accurate natural hands and two arms/two legs. Entire body/equipment visible with breathing room, detailed fabric and soft studio shading. Landscape 3:2, transparent background. No room, glow backdrop, text, arrows, logos, or ghost limbs.",
+      "path": "C:\\Users\\nort1\\.codex\\generated_images\\01a0f057-9a25-7b83-864b-adc777ee5d93\\exec-ec0b7908-0319-418c-bdf4-6753cba9ad43.png"
+    },
+    {
+      "name": "One-arm dumbbell row",
+      "id": "one-arm-dumbbell-row",
+      "prompt": "Use case: scientific-educational. Create one premium polished 3D exercise illustration. Reference image is exact UNISEX character and style only: fully clothed gender-neutral faceless silver porcelain mannequin, ordinary balanced proportions, charcoal short-sleeved T-SHIRT, jogger trousers and sneakers with subtle lime trim. NEW POSE: Side three-quarter view hinged neutral back, staggered feet both grounded, LEFT hand braced on OWN front thigh above knee. RIGHT hand draws ONE charcoal DUMBBELL toward right hip elbow back. NO BENCH or furniture. Accurate natural hands and two arms/two legs. Entire body/equipment visible with breathing room, detailed fabric and soft studio shading. Landscape 3:2, transparent background. No room, glow backdrop, text, arrows, logos, or ghost limbs.",
+      "path": "C:\\Users\\nort1\\.codex\\generated_images\\01a0f057-9a25-7b83-864b-adc777ee5d93\\exec-4f61a843-c217-45a5-b3b1-94e08b2cfcc5.png"
+    }
+  ]
+}

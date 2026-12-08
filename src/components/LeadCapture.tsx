@@ -6,11 +6,13 @@ import { trackEvent } from "../lib/analytics";
 
 type LeadCaptureProps = {
   onSubmit: (lead: LeadData) => Promise<void>;
+  draft: LeadData;
+  onDraftChange: (draft: LeadData) => void;
+  onEditAnswers: () => void;
 };
 
-export function LeadCapture({ onSubmit }: LeadCaptureProps) {
-  const [firstName, setFirstName] = useState("");
-  const [email, setEmail] = useState("");
+export function LeadCapture({ onSubmit, draft, onDraftChange, onEditAnswers }: LeadCaptureProps) {
+  const { firstName, lastName, email } = draft;
   const [error, setError] = useState("");
   const [submitting, setSubmitting] = useState(false);
 
@@ -24,6 +26,12 @@ export function LeadCapture({ onSubmit }: LeadCaptureProps) {
       return;
     }
 
+    if (!lastName.trim()) {
+      trackEvent("lead_validation_failed", { field: "lastName" });
+      setError("Enter your surname.");
+      return;
+    }
+
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.trim())) {
       trackEvent("lead_validation_failed", { field: "email" });
       setError("Enter a valid email address.");
@@ -31,20 +39,25 @@ export function LeadCapture({ onSubmit }: LeadCaptureProps) {
     }
 
     setSubmitting(true);
-    await onSubmit({ firstName: firstName.trim(), email: email.trim() });
-    setSubmitting(false);
+    try {
+      await onSubmit({ firstName: firstName.trim(), lastName: lastName.trim(), email: email.trim() });
+    } catch {
+      setError("Your plan could not be opened. Please try again.");
+    } finally {
+      setSubmitting(false);
+    }
   }
 
   return (
-    <main className="grid min-h-screen place-items-center px-5 py-8">
-      <section className="w-full max-w-xl rounded-xl border border-border bg-surface p-5 shadow-lime sm:p-8">
+    <main className="gate-page">
+      <section className="gate-card">
         <BrandMark />
-        <div className="mt-10 space-y-4">
+        <div className="mt-6 space-y-3">
           <div className="inline-flex items-center gap-2 rounded-full border border-lime/25 bg-lime/10 px-3 py-2 text-xs font-bold uppercase tracking-[0.12em] text-lime">
             <Lock size={14} />
             Plan unlocked
           </div>
-          <h1 className="text-4xl font-extrabold leading-tight tracking-[-0.02em] text-white">
+          <h1 className="text-3xl sm:text-4xl font-extrabold leading-tight tracking-[-0.02em] text-white">
             Your 7-Day Plan Is Ready
           </h1>
           <p className="leading-7 text-muted">
@@ -52,14 +65,31 @@ export function LeadCapture({ onSubmit }: LeadCaptureProps) {
           </p>
         </div>
 
-        <form className="mt-8 space-y-4" onSubmit={handleSubmit}>
+        <form className="mt-6 space-y-5" onSubmit={handleSubmit}>
           <label className="block">
             <span className="mb-2 block text-sm font-bold text-white">First name</span>
             <input
               className="input"
               value={firstName}
-              onChange={(event) => setFirstName(event.target.value)}
-              placeholder="Allan"
+              onChange={(event) => onDraftChange({ ...draft, firstName: event.target.value })}
+              placeholder="your name"
+              name="firstName"
+              autoComplete="given-name"
+              maxLength={100}
+              required
+            />
+          </label>
+          <label className="block">
+            <span className="mb-2 block text-sm font-bold text-white">Surname</span>
+            <input
+              className="input"
+              value={lastName}
+              onChange={(event) => onDraftChange({ ...draft, lastName: event.target.value })}
+              placeholder="your surname"
+              name="lastName"
+              autoComplete="family-name"
+              maxLength={100}
+              required
             />
           </label>
           <label className="block">
@@ -67,9 +97,12 @@ export function LeadCapture({ onSubmit }: LeadCaptureProps) {
             <input
               className="input"
               value={email}
-              onChange={(event) => setEmail(event.target.value)}
-              placeholder="you@example.com"
+              onChange={(event) => onDraftChange({ ...draft, email: event.target.value })}
+              placeholder="you@email.com"
               type="email"
+              name="email"
+              autoComplete="email"
+              required
             />
           </label>
 
@@ -80,6 +113,7 @@ export function LeadCapture({ onSubmit }: LeadCaptureProps) {
             <ArrowRight size={18} />
           </button>
         </form>
+        <button type="button" className="btn-secondary mt-4" onClick={onEditAnswers} disabled={submitting}>Change answers</button>
       </section>
     </main>
   );

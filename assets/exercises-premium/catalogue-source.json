@@ -1,0 +1,266 @@
+[
+  {
+    "name": "Bodyweight squat",
+    "id": "bodyweight-squat",
+    "alt": "Bodyweight squat: side view of the exercise setup.",
+    "viewLabel": ""
+  },
+  {
+    "name": "Goblet squat",
+    "id": "goblet-squat",
+    "alt": "Goblet squat: three-quarter side view of the exercise setup.",
+    "viewLabel": ""
+  },
+  {
+    "name": "Wall push-up",
+    "id": "wall-push-up",
+    "alt": "Wall push-up: side view of the exercise setup.",
+    "viewLabel": ""
+  },
+  {
+    "name": "Wall push-up with feet closer to the wall",
+    "id": "wall-push-up-close",
+    "alt": "Wall push-up with feet closer to the wall: side view of the exercise setup.",
+    "viewLabel": ""
+  },
+  {
+    "name": "Dumbbell Romanian deadlift",
+    "id": "dumbbell-romanian-deadlift",
+    "alt": "Dumbbell Romanian deadlift: side view of the exercise setup.",
+    "viewLabel": ""
+  },
+  {
+    "name": "Band Romanian deadlift",
+    "id": "band-romanian-deadlift",
+    "alt": "Band Romanian deadlift: side view of the exercise setup.",
+    "viewLabel": ""
+  },
+  {
+    "name": "Seated band row",
+    "id": "seated-band-row",
+    "alt": "Seated band row: side view of the exercise setup.",
+    "viewLabel": ""
+  },
+  {
+    "name": "Seated band row with less band stretch",
+    "id": "seated-band-row-easy",
+    "alt": "Seated band row with less band stretch: side view of the exercise setup.",
+    "viewLabel": ""
+  },
+  {
+    "name": "Glute bridge",
+    "id": "glute-bridge",
+    "alt": "Glute bridge: side view of the exercise setup.",
+    "viewLabel": ""
+  },
+  {
+    "name": "Dumbbell floor press",
+    "id": "dumbbell-floor-press",
+    "alt": "Dumbbell floor press: side view of the exercise setup.",
+    "viewLabel": ""
+  },
+  {
+    "name": "One-arm dumbbell row",
+    "id": "one-arm-dumbbell-row",
+    "alt": "One-arm dumbbell row: three-quarter side view of the exercise setup.",
+    "viewLabel": ""
+  },
+  {
+    "name": "Machine chest press",
+    "id": "machine-chest-press",
+    "alt": "Machine chest press: side view of the exercise setup.",
+    "viewLabel": ""
+  },
+  {
+    "name": "Seated cable row",
+    "id": "seated-cable-row",
+    "alt": "Seated cable row: side view of the exercise setup.",
+    "viewLabel": ""
+  },
+  {
+    "name": "Leg press",
+    "id": "leg-press",
+    "alt": "Leg press: side view of the exercise setup.",
+    "viewLabel": ""
+  },
+  {
+    "name": "Supported split squat",
+    "id": "supported-split-squat",
+    "alt": "Supported split squat: side view of the exercise setup.",
+    "viewLabel": ""
+  },
+  {
+    "name": "Standing calf raise",
+    "id": "standing-calf-raise",
+    "alt": "Standing calf raise: side view of the exercise setup.",
+    "viewLabel": ""
+  },
+  {
+    "name": "Prone W raise",
+    "id": "prone-w-raise",
+    "alt": "Prone W raise: overhead view of the exercise setup.",
+    "viewLabel": "Top view, face down"
+  },
+  {
+    "name": "Standing shoulder-blade squeeze",
+    "id": "shoulder-blade-squeeze",
+    "alt": "Standing shoulder-blade squeeze: rear view of the exercise setup.",
+    "viewLabel": "Rear view"
+  },
+  {
+    "name": "Dead bug",
+    "id": "dead-bug",
+    "alt": "Dead bug: three-quarter side view of the exercise setup.",
+    "viewLabel": ""
+  },
+  {
+    "name": "Dead bug moving one heel at a time",
+    "id": "dead-bug-heel-slide",
+    "alt": "Dead bug moving one heel at a time: side view of the exercise setup.",
+    "viewLabel": ""
+  },
+  {
+    "name": "Push-up",
+    "id": "push-up",
+    "alt": "Push-up: unisex exercise setup illustration.",
+    "viewLabel": ""
+  },
+  {
+    "name": "Knee push-up",
+    "id": "knee-push-up",
+    "alt": "Knee push-up: unisex exercise setup illustration.",
+    "viewLabel": ""
+  },
+  {
+    "name": "Bench incline push-up",
+    "id": "bench-incline-push-up",
+    "alt": "Bench incline push-up: unisex exercise setup illustration.",
+    "viewLabel": ""
+  },
+  {
+    "name": "Inverted row",
+    "id": "inverted-row",
+    "alt": "Inverted row: unisex exercise setup illustration.",
+    "viewLabel": ""
+  },
+  {
+    "name": "Pull-up",
+    "id": "pull-up",
+    "alt": "Pull-up: unisex exercise setup illustration.",
+    "viewLabel": ""
+  },
+  {
+    "name": "Bench step-up",
+    "id": "bench-step-up",
+    "alt": "Bench step-up: unisex exercise setup illustration.",
+    "viewLabel": ""
+  },
+  {
+    "name": "Reverse lunge",
+    "id": "reverse-lunge",
+    "alt": "Reverse lunge: unisex exercise setup illustration.",
+    "viewLabel": ""
+  },
+  {
+    "name": "Single-leg glute bridge",
+    "id": "single-leg-glute-bridge",
+    "alt": "Single-leg glute bridge: unisex exercise setup illustration.",
+    "viewLabel": ""
+  },
+  {
+    "name": "Bird dog",
+    "id": "bird-dog",
+    "alt": "Bird dog: unisex exercise setup illustration.",
+    "viewLabel": ""
+  },
+  {
+    "name": "Forearm plank",
+    "id": "forearm-plank",
+    "alt": "Forearm plank: unisex exercise setup illustration.",
+    "viewLabel": ""
+  },
+  {
+    "name": "Side plank",
+    "id": "side-plank",
+    "alt": "Side plank: unisex exercise setup illustration.",
+    "viewLabel": ""
+  },
+  {
+    "name": "Dumbbell bench press",
+    "id": "dumbbell-bench-press",
+    "alt": "Dumbbell bench press: unisex exercise setup illustration.",
+    "viewLabel": ""
+  },
+  {
+    "name": "Dumbbell shoulder press",
+    "id": "dumbbell-shoulder-press",
+    "alt": "Dumbbell shoulder press: unisex exercise setup illustration.",
+    "viewLabel": ""
+  },
+  {
+    "name": "Lat pulldown",
+    "id": "lat-pulldown",
+    "alt": "Lat pulldown: unisex exercise setup illustration.",
+    "viewLabel": ""
+  },
+  {
+    "name": "Seated leg curl",
+    "id": "seated-leg-curl",
+    "alt": "Seated leg curl: unisex exercise setup illustration.",
+    "viewLabel": ""
+  },
+  {
+    "name": "Cable triceps pushdown",
+    "id": "cable-triceps-pushdown",
+    "alt": "Cable triceps pushdown: unisex exercise setup illustration.",
+    "viewLabel": ""
+  },
+  {
+    "name": "Dumbbell biceps curl",
+    "id": "dumbbell-biceps-curl",
+    "alt": "Dumbbell biceps curl: unisex exercise setup illustration.",
+    "viewLabel": ""
+  },
+  {
+    "name": "Band squat",
+    "id": "band-squat",
+    "alt": "Band squat: unisex exercise setup illustration.",
+    "viewLabel": ""
+  },
+  {
+    "name": "Band bent-over row",
+    "id": "band-bent-over-row",
+    "alt": "Band bent-over row: unisex exercise setup illustration.",
+    "viewLabel": ""
+  },
+  {
+    "name": "Band pull-apart",
+    "id": "band-pull-apart",
+    "alt": "Band pull-apart: unisex exercise setup illustration.",
+    "viewLabel": ""
+  },
+  {
+    "name": "Kettlebell deadlift",
+    "id": "kettlebell-deadlift",
+    "alt": "Kettlebell deadlift: unisex exercise setup illustration.",
+    "viewLabel": ""
+  },
+  {
+    "name": "Kettlebell goblet squat",
+    "id": "kettlebell-goblet-squat",
+    "alt": "Kettlebell goblet squat: unisex exercise setup illustration.",
+    "viewLabel": ""
+  },
+  {
+    "name": "Kettlebell floor press",
+    "id": "kettlebell-floor-press",
+    "alt": "Kettlebell floor press: unisex exercise setup illustration.",
+    "viewLabel": ""
+  },
+  {
+    "name": "One-arm kettlebell row",
+    "id": "one-arm-kettlebell-row",
+    "alt": "One-arm kettlebell row: unisex exercise setup illustration.",
+    "viewLabel": ""
+  }
+]

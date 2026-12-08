@@ -6,7 +6,7 @@ const target = path.join(dist, "workout-planner");
 
 fs.mkdirSync(target, { recursive: true });
 
-for (const entry of ["index.html", "assets", "nort-logo.png"]) {
+for (const entry of ["index.html", "assets", "nort-logo.png", "exercises-premium", "exercises"]) {
   const from = path.join(dist, entry);
   const to = path.join(target, entry);
   fs.cpSync(from, to, { recursive: true });

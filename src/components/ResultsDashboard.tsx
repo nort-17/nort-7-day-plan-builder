@@ -1,132 +1,55 @@
-import type { LeadData, PlanResult, QuizAnswers } from "../types";
+import { Fragment } from "react";
+import { ArrowUpRight, CalendarDays, Dumbbell, Repeat2 } from "lucide-react";
+import type { Exercise, LeadData, PlanResult, QuizAnswers } from "../types";
+import { getExerciseIllustration } from "../lib/exerciseIllustrations";
 import { BrandMark } from "./BrandMark";
-import { BadDayWorkout } from "./BadDayWorkout";
-import { CoachingCTA } from "./CoachingCTA";
-import { ExerciseSwaps } from "./ExerciseSwaps";
-import { FatLossChecklist } from "./FatLossChecklist";
-import { ProgressTracker } from "./ProgressTracker";
 import { ResultHeroCard } from "./ResultHeroCard";
-import { WeeklySchedule } from "./WeeklySchedule";
-import { WorkoutDetail } from "./WorkoutDetail";
-import { getPersonalizationReasons } from "../lib/personalization";
+import { buildApplyUrl, trackEvent } from "../lib/analytics";
+import { bodyweightPullNotice, exerciseCues, exerciseSummary, isResistanceDay, programCopy, programGuidance, weekDetail, weekLabel, sessionLabel, reportAlternatives, reportNotice } from "../lib/programPresentation";
 
-type ResultsDashboardProps = {
-  lead: LeadData;
-  answers: QuizAnswers;
-  result: PlanResult;
-  selectedDay: number;
-  completedDays: number[];
-  onSelectDay: (day: number) => void;
-  onToggleDay: (day: number) => void;
-  onReset: () => void;
-};
+type Props = {lead:LeadData;answers:QuizAnswers;result:PlanResult;onReset:()=>void;onEdit:()=>void;captureMessage:string;onRetryCapture:()=>void;retrying:boolean;storageNotice:boolean};
 
-export function ResultsDashboard({
-  lead,
-  answers,
-  result,
-  selectedDay,
-  completedDays,
-  onSelectDay,
-  onToggleDay,
-  onReset,
-}: ResultsDashboardProps) {
-  const day = result.schedule.find((item) => item.day === selectedDay) ?? result.schedule[0];
-  const dayOne = result.schedule[0];
-  const reasons = getPersonalizationReasons(answers);
-
-  return (
-    <main className="px-5 py-6">
-      <div className="mx-auto max-w-6xl">
-        <header className="mb-6 flex items-center justify-between">
-          <BrandMark />
-        </header>
-
-        <div className="space-y-6">
-          <ResultHeroCard lead={lead} answers={answers} result={result} onReset={onReset} />
-
-          <section className="grid gap-4 md:grid-cols-3">
-            <InfoCard title="Step 1" body={`Do ${dayOne.title}. It takes ${dayOne.duration} minutes.`} />
-            <InfoCard title="Step target" body={result.stepTarget} />
-            <InfoCard title="If life gets busy" body="Do the 5-minute fallback workout instead of skipping." />
-          </section>
-
-          {reasons.length > 0 ? (
-            <section className="rounded-xl border border-lime/25 bg-lime/10 p-5 sm:p-6">
-              <p className="eyebrow">Why this plan fits</p>
-              <div className="mt-4 grid gap-3 md:grid-cols-3">
-                {reasons.map((reason) => (
-                  <p key={reason} className="rounded-lg border border-lime/20 bg-void p-4 text-sm font-semibold leading-6 text-zinc-200">
-                    {reason}
-                  </p>
-                ))}
-              </div>
-            </section>
-          ) : null}
-
-          <div className="grid gap-6 lg:grid-cols-[1.15fr_0.85fr]">
-            <WorkoutDetail day={day} completed={completedDays.includes(day.day)} onComplete={() => onToggleDay(day.day)} />
-            <div className="space-y-6">
-              <ProgressTracker completedDays={completedDays} onToggle={onToggleDay} />
-              <BadDayWorkout workout={result.badDayWorkout} />
-            </div>
-          </div>
-
-          <WeeklySchedule
-            schedule={result.schedule}
-            selectedDay={selectedDay}
-            completedDays={completedDays}
-            onSelect={onSelectDay}
-          />
-
-          <details className="rounded-xl border border-border bg-surface p-5 sm:p-6">
-            <summary className="cursor-pointer list-none">
-              <p className="eyebrow">Optional Details</p>
-              <h2 className="mt-2 text-2xl font-extrabold text-white">Nutrition, recovery, and swaps</h2>
-              <p className="mt-2 text-sm text-muted">Open this when you want the extra detail. You do not need it to start Day 1.</p>
-            </summary>
-            <div className="mt-6 grid gap-6 lg:grid-cols-2">
-              <FatLossChecklist nutritionFocus={result.nutritionFocus} />
-              <div className="card bg-void">
-                <p className="eyebrow">Recovery Advice</p>
-                <h2 className="mt-2 text-2xl font-extrabold text-white">Protect the habit</h2>
-                <p className="mt-3 leading-7 text-zinc-300">{result.recoveryAdvice}</p>
-                <p className="mt-5 rounded-lg border-l-4 border-lime bg-surface p-4 text-sm leading-6 text-muted">
-                  {result.consistencyRule}
-                </p>
-              </div>
-              <div className="lg:col-span-2">
-                <ExerciseSwaps swaps={result.exerciseSwaps} />
-              </div>
-            </div>
-          </details>
-
-          <CoachingCTA />
-          <Footer />
-        </div>
-      </div>
-    </main>
-  );
+function WorkoutTable({exercises,title}:{exercises:Exercise[];title:string}) {
+  return <table className="program-table" aria-label={title}><thead><tr><th scope="col">Exercise</th><th scope="col">Sets</th><th scope="col">Reps / time</th><th scope="col">Rest</th></tr></thead><tbody>{exercises.map(e=>{
+    const illustration=getExerciseIllustration(e.name);
+    const cues = <>{exerciseCues(e).map(cue=><p key={cue}>{cue}</p>)}{e.notes?<p className="exercise-specific-note">{e.notes}</p>:null}</>;
+    return <Fragment key={e.name}><tr className="exercise-main-row"><th scope="row"><div className="exercise-identity"><div className="exercise-text">{e.name}<span className="exercise-summary">{exerciseSummary(e)}</span></div>{illustration?<figure className="exercise-visual"><img className="exercise-illustration" src={illustration.src} alt={illustration.alt} width={illustration.width} height={illustration.height} data-exercise-art={illustration.id}/>{illustration.viewLabel?<figcaption>{illustration.viewLabel}</figcaption>:null}</figure>:null}</div></th><td>{e.sets??"-"}</td><td>{e.reps??e.time}</td><td>{e.rest??"As needed"}</td></tr><tr className="exercise-cue-row"><td colSpan={4}><details className="exercise-cue"><summary aria-label={"How to do " + e.name}>How to do it</summary><div className="exercise-cue-content">{cues}</div></details><div className="exercise-print-cues">{cues}</div></td></tr></Fragment>;
+  })}</tbody></table>;
 }
 
-function InfoCard({ title, body }: { title: string; body: string }) {
-  return (
-    <article className="card">
-      <p className="eyebrow">{title}</p>
-      <p className="mt-3 leading-7 text-zinc-300">{body}</p>
-    </article>
-  );
+export function ResultsDashboard(p:Props) {
+  const workouts = p.result.schedule.filter(isResistanceDay);
+  const alternatives = reportAlternatives(p.answers,p.result);
+  const notice = reportNotice(p.result);
+  const pullNotice = bodyweightPullNotice(p.answers);
+  const guidance = programGuidance(p.answers,p.result);
+  return <main className="plan-page"><div className="program-shell">
+    <header className="plan-brand"><BrandMark/><span className="eyebrow">Free 7-day program</span></header>
+    <ResultHeroCard lead={p.lead} answers={p.answers} result={p.result} onReset={p.onReset} onEdit={p.onEdit}/>
+    {p.captureMessage?<div className="capture-notice no-print" role="status"><p>{p.captureMessage}</p><button className="btn-secondary mt-3" disabled={p.retrying} onClick={p.onRetryCapture}>{p.retrying?"Retrying...":"Retry email details"}</button><p className="mt-2 text-xs text-muted">Your plan and PDF are available.</p></div>:null}
+
+    <section id="plan" className="week-panel" aria-labelledby="week-heading">
+      <div className="report-heading"><CalendarDays aria-hidden="true"/><div><p className="eyebrow">Your schedule</p><h2 id="week-heading">{programCopy.weekTitle}</h2></div></div>
+      <p className="report-subtitle">{programCopy.weekNote}</p>
+      <table className="week-table" aria-label="Seven-day schedule"><thead><tr><th scope="col">Day</th><th scope="col">Plan</th><th scope="col">Est. time</th></tr></thead><tbody>{p.result.schedule.map(day=><tr key={day.day} className={isResistanceDay(day)?"training-row":"recovery-row"}><th scope="row"><span className="day-label">Day {day.day}</span></th><td>{isResistanceDay(day)?<a href={"#workout-"+day.day}>{weekLabel(day)}<ArrowUpRight size={14} aria-hidden="true"/></a>:weekLabel(day)}{!isResistanceDay(day)?<span className="week-detail">{weekDetail(day)}</span>:null}</td><td>{isResistanceDay(day)?"~":""}{day.duration} min</td></tr>)}</tbody></table>
+    </section>
+
+    <section className="workouts-section" aria-labelledby="workouts-heading">
+      <div className="report-heading"><Dumbbell aria-hidden="true"/><div><p className="eyebrow">Train from these sheets</p><h2 id="workouts-heading">{programCopy.workoutsTitle}</h2></div></div>
+      <p className="report-subtitle">{programCopy.workoutsNote}</p>
+      <div className="instruction-strip">{programCopy.instructions.map(i=><div key={i.title}><h3>{i.title}</h3><p>{i.text}</p></div>)}</div>
+      {notice?<p className="coverage-notice" role="note">{notice}</p>:null}
+      {pullNotice?<p className="coverage-notice" role="note">{pullNotice}</p>:null}
+      {p.answers.limitations.some(v=>v!=="none")?<p className="program-note">{programCopy.caution}</p>:null}
+      <div className="workout-stack">{workouts.map(day=><article id={"workout-"+day.day} key={day.day} className="workout-card"><div className="workout-heading"><div><span className="day-badge">Day {day.day}</span><h3>{sessionLabel(day)}</h3></div><span className="workout-time">~{day.duration} min</span></div>{day.lightPractice?<p className="practice-note">Light practice: use easy resistance and finish each set with 3-4 good reps left.</p>:null}<WorkoutTable title={"Day "+day.day+": "+sessionLabel(day)} exercises={day.exercises}/></article>)}</div>
+      {alternatives.length?<section className="alternatives-section" aria-labelledby="alternatives-heading"><div className="report-heading"><Repeat2 aria-hidden="true"/><div><p className="eyebrow">Use when needed</p><h2 id="alternatives-heading">Exercise alternatives</h2></div></div><p className="report-subtitle">Replace the named exercise only on the indicated day. Use the sets, reps and rest shown for its alternative.</p><div className="workout-stack">{alternatives.map(a=><article className="workout-card alternative-card" key={a.insteadOf+":"+a.days.join(",")}><div className="alternative-heading"><h3>Instead of {a.insteadOf} · {a.days.length === 1 ? "Day" : "Days"} {a.days.join(", ")}</h3><p>{a.reason}</p></div><WorkoutTable title={"Alternative to "+a.insteadOf} exercises={[a.exercise]}/></article>)}</div></section>:null}
+
+    </section>
+
+    <section className="guidance-section" aria-labelledby="guidance-heading"><div className="report-heading"><Repeat2 aria-hidden="true"/><div><p className="eyebrow">Repeat, then progress</p><h2 id="guidance-heading">{programCopy.guidanceTitle}</h2></div></div><div className="guidance-grid">{guidance.map(g=><article key={g.title}><h3>{g.title}</h3><p>{g.text}</p></article>)}</div></section>
+
+    <section className="program-coaching no-print"><p className="eyebrow">Your next step</p><h2>{programCopy.coachingTitle}</h2><p>{programCopy.coachingBody}</p><a href={buildApplyUrl("workout-planner")} onClick={()=>trackEvent("coaching_cta_clicked",{obstacle:p.answers.obstacle})}>Apply for NORT coaching<ArrowUpRight size={18}/></a></section>
+    <footer className="plan-footer"><p>{programCopy.footer}</p>{p.storageNotice?<p className="mt-2 no-print">Browser storage is unavailable. Download your PDF to keep the plan.</p>:null}<p className="mt-2">Copyright 2026 NORT. All rights reserved.</p></footer>
+  </div></main>;
 }
 
-function Footer() {
-  return (
-    <footer className="border-t border-border py-8 text-sm leading-6 text-muted">
-      <p className="font-extrabold uppercase tracking-[0.12em] text-lime">NORT</p>
-      <p>No gym. No guesswork. No starting over.</p>
-      <p className="mt-4 max-w-4xl">
-        Disclaimer: This plan is for general fitness education only and is not medical advice. If you have injuries, medical conditions, or are unsure whether exercise is safe for you, consult a qualified professional before starting. Stop any exercise that causes sharp pain.
-      </p>
-      <p className="mt-4">Copyright 2026 NORT. All rights reserved.</p>
-    </footer>
-  );
-}
